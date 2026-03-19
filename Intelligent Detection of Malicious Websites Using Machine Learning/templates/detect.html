@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Malicious Website Detection</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+
+background:
+linear-gradient(135deg,#141E30,#243B55),
+url('{{ url_for('static', filename='inp3.jpg') }}');
+
+background-size:cover;
+background-blend-mode:overlay;
+
+color:white;
+
+}
+
+/* MAIN CARD */
+
+.container{
+
+width:420px;
+padding:40px;
+
+border-radius:20px;
+
+background:rgba(255,255,255,0.08);
+
+backdrop-filter:blur(15px);
+
+box-shadow:0 10px 40px rgba(0,0,0,0.6);
+
+text-align:center;
+
+}
+
+/* TITLE */
+
+h1{
+
+font-size:26px;
+margin-bottom:25px;
+
+color:#00e5ff;
+
+line-height:1.4;
+
+}
+
+/* LABEL */
+
+label{
+
+display:block;
+
+text-align:left;
+
+font-size:16px;
+
+margin-bottom:6px;
+
+margin-top:15px;
+
+font-weight:600;
+
+}
+
+/* INPUT */
+
+input,select{
+
+width:100%;
+
+padding:12px;
+
+border-radius:8px;
+
+border:none;
+
+font-size:16px;
+
+margin-top:5px;
+
+background:#f2f2f2;
+
+outline:none;
+
+}
+
+/* BUTTONS */
+
+.btn{
+
+width:100%;
+
+padding:12px;
+
+border:none;
+
+border-radius:30px;
+
+font-size:16px;
+
+font-weight:600;
+
+cursor:pointer;
+
+margin-top:20px;
+
+transition:0.3s;
+
+}
+
+/* DETECT */
+
+.detect{
+
+background:linear-gradient(45deg,#00c853,#64dd17);
+
+color:white;
+
+}
+
+/* HOME */
+
+.home{
+
+background:linear-gradient(45deg,#2979ff,#00b0ff);
+
+color:white;
+
+}
+
+/* HOVER */
+
+.btn:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 6px 15px rgba(0,0,0,0.4);
+
+}
+
+.footer{
+
+margin-top:15px;
+
+font-size:13px;
+
+color:#ccc;
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🛡 Intelligent Detection of<br>Malicious Websites<br>Using Machine Learning</h1>
+
+<form action="/predict" method="POST">
+
+<label>🌐 Enter Website URL</label>
+<input type="text" name="url" placeholder="https://example.com" required>
+
+<label>🔒 Select Protocol</label>
+
+<select name="protocol">
+
+<option value="http">HTTP</option>
+<option value="https">HTTPS</option>
+<option value="ftp">FTP</option>
+<option value="sftp">SFTP</option>
+<option value="smtp">SMTP</option>
+<option value="pop3">POP3</option>
+<option value="imap">IMAP</option>
+<option value="dns">DNS</option>
+<option value="snmp">SNMP</option>
+<option value="telnet">Telnet</option>
+<option value="rdp">RDP</option>
+<option value="icmp">ICMP</option>
+
+</select>
+
+<button class="btn detect">🚀 Detect Website</button>
+
+</form>
+
+<button class="btn home" onclick="location.href='/'">🏠 Return Home</button>
+
+<div class="footer">
+ML Based Cyber Security Detection System
+</div>
+
+</div>
+
+</body>
+</html>

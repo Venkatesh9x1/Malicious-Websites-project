@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Malicious Website Detection</title>
+
+<style>
+body {
+font-family:'Times New Roman', Times, serif;
+margin:0;
+background-image:url('{{ url_for('static', filename='inp3.jpg') }}');
+background-size:cover;
+background-position:center;
+color:#ffffff;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:40px;
+}
+
+h1{
+font-size:36px;
+font-weight:bold;
+color:#ffeb3b;
+text-shadow:2px 2px 4px rgba(0,0,0,0.8);
+margin-bottom:20px;
+}
+
+h2{
+color:#ffeb3b;
+font-size:28px;
+font-weight:bold;
+margin-top:25px;
+}
+
+ol,ul{
+text-align:left;
+font-size:20px;
+background:rgba(0,0,0,0.7);
+padding:20px;
+border-radius:10px;
+width:85%;
+}
+
+li{
+margin:10px 0;
+}
+
+.content-box{
+text-align:left;
+background:rgba(0,0,0,0.85);
+padding:25px;
+border-radius:15px;
+width:85%;
+font-size:18px;
+line-height:1.7;
+margin-top:20px;
+}
+
+.highlight-box{
+background:linear-gradient(135deg,#1a237e,#0d47a1);
+padding:25px;
+border-radius:15px;
+width:85%;
+box-shadow:0 8px 20px rgba(0,0,0,0.5);
+margin-top:30px;
+}
+
+.highlight-box h2{
+color:#00e5ff;
+text-align:center;
+}
+
+.btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+padding:12px 24px;
+font-size:18px;
+font-weight:bold;
+border:none;
+border-radius:30px;
+cursor:pointer;
+margin-top:30px;
+color:#ffffff;
+width:260px;
+background-color:#2196f3;
+box-shadow:0 4px 8px rgba(0,0,0,0.3);
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+</style>
+</head>
+
+<body>
+
+<h1>🛡️ Intelligent Detection of Malicious Websites Using Machine Learning</h1>
+
+<ol>
+<li>🎣 <b>Phishing Websites:</b> Fake websites designed to steal login credentials and personal data.</li>
+<li>💀 <b>Malware Distribution:</b> Websites that automatically install malicious software.</li>
+<li>🔒 <b>Ransomware Pages:</b> Websites used to spread ransomware attacks.</li>
+<li>📡 <b>Drive-by Downloads:</b> Automatic downloads without user consent.</li>
+<li>🌐 <b>Fake Login Pages:</b> Websites impersonating trusted platforms.</li>
+<li>⚠️ <b>URL Obfuscation:</b> Attackers hide malicious URLs using encoding tricks.</li>
+<li>🕵️ <b>Redirection Attacks:</b> Redirect users to dangerous websites.</li>
+<li>💻 <b>Exploit Kits:</b> Websites exploiting browser vulnerabilities.</li>
+<li>🔑 <b>Credential Harvesting:</b> Collecting sensitive user information.</li>
+<li>📊 <b>Botnet Control Pages:</b> Websites controlling infected devices.</li>
+</ol>
+
+<div class="highlight-box">
+
+<h2>🚀 Project Workflow & Instructions</h2>
+
+<ul>
+
+<li>📝 <b>Step 1 – User Input:</b> The user enters a website URL into the detection system.</li>
+
+<li>🔍 <b>Step 2 – Feature Extraction:</b> Important URL features are extracted such as:
+<ul>
+<li>Length of URL</li>
+<li>Presence of special characters</li>
+<li>Domain information</li>
+<li>Protocol type (HTTP/HTTPS)</li>
+<li>Number of subdomains</li>
+</ul>
+</li>
+
+<li>⚙️ <b>Step 3 – Data Preprocessing:</b> Extracted features are cleaned and formatted for machine learning analysis.</li>
+
+<li>🤖 <b>Step 4 – Machine Learning Model:</b> The trained ML model analyzes the URL patterns to identify malicious behavior.</li>
+
+<li>📊 <b>Step 5 – Classification:</b> The system predicts whether the URL is:
+<ul>
+<li>✅ Legitimate Website</li>
+<li>⚠️ Suspicious Website</li>
+<li>❌ Malicious Website</li>
+</ul>
+</li>
+
+<li>🛡️ <b>Step 6 – Security Recommendation:</b> The system provides warnings and safety suggestions.</li>
+
+<li>💾 <b>Step 7 – Result Storage:</b> The analyzed URL and prediction results are stored in the database.</li>
+
+<li>📜 <b>Step 8 – History Review:</b> Users can view previously analyzed URLs and results.</li>
+
+</ul>
+
+</div>
+
+<div class="content-box">
+
+<h2>📌 Introduction</h2>
+
+<p>
+The rapid growth of the internet has increased the number of malicious websites that attempt to steal
+sensitive user information or distribute malware. Traditional security systems often fail to detect
+newly created malicious URLs. Machine Learning provides an intelligent approach to analyze patterns
+within URLs and automatically classify them as safe or malicious.
+</p>
+
+<h2>⚡ Advantages of Machine Learning Based Detection</h2>
+
+<ul>
+<li>⚡ Fast and automated detection of suspicious websites</li>
+<li>🎯 High prediction accuracy using trained models</li>
+<li>🤖 Ability to detect unknown or newly generated malicious URLs</li>
+<li>📈 Scalable for large-scale internet data</li>
+<li>🔍 Continuous improvement through model retraining</li>
+</ul>
+
+<h2>⚠️ Challenges</h2>
+
+<ul>
+<li>⚖️ Large dataset requirements for model training</li>
+<li>🔄 Attack techniques constantly evolving</li>
+<li>⚡ High computational resources for large models</li>
+<li>🔐 Data privacy and security considerations</li>
+</ul>
+
+<h2>📌 Conclusion</h2>
+
+<p>
+The Intelligent Detection of Malicious Websites using Machine Learning provides a proactive
+approach to cybersecurity. By analyzing URL features and applying machine learning algorithms,
+the system can effectively detect and classify malicious websites, helping users avoid
+online threats and ensuring safer browsing experiences.
+</p>
+
+</div>
+
+<button class="btn" onclick="location.href='/'">🏠 Return Home</button>
+
+</body>
+</html>
